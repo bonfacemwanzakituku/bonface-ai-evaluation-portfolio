@@ -1,0 +1,103 @@
+
+[
+  {
+    "record_id": "AFR-001",
+    "message": "Your printing is excellent. Thank you for the quality work! I would also like to order 20 more T-shirts for my business.",
+    "language": "English",
+    "sentiment": "POSITIVE",
+    "primary_intent": "PLACE ORDER",
+    "secondary_intents": ["POSITIVE FEEDBACK"],
+    "annotator_justification": "The customer praises the printing service and requests another order.",
+    "review_status": "PENDING"
+  },
+  {
+    "record_id": "AFR-002",
+    "message": "Nililipa jana kupitia M-Pesa, lakini hamjanithibitishia malipo yangu. Tafadhali angalieni.",
+    "language": "Kiswahili",
+    "sentiment": "NEGATIVE",
+    "primary_intent": "PAYMENT CONFIRMATION",
+    "secondary_intents": ["COMPLAINT"],
+    "annotator_justification": "The customer explicitly says they paid the day before using M-Pesa and asks for payment confirmation, expressing dissatisfaction with the delay in confirmation.",
+    "review_status": "PENDING"
+  },
+  {
+    "record_id": "AFR-003",
+    "message": "Nimepokea T-shirts zangu, but honestly the colours are different from what I ordered. I need them replaced as soon as possible.",
+    "language": "English-Kiswahili code-switching",
+    "sentiment": "NEGATIVE",
+    "primary_intent": "COMPLAINT",
+    "secondary_intents": [],
+    "annotator_justification": "The customer reports that the delivered T-shirts have incorrect colours and requests replacement.",
+    "review_status": "PENDING"
+  },
+  {
+    "record_id": "AFR-004",
+    "message": "Asanteni sana kwa huduma nzuri. Nataka kujua kama mnafungua Jumamosi na kama naweza kuagiza mabango ya biashara.",
+    "language": "Kiswahili",
+    "sentiment": "POSITIVE",
+    "primary_intent": "GENERAL INFORMATION",
+    "secondary_intents": ["POSITIVE FEEDBACK"],
+    "annotator_justification": "The customer praises the service and asks whether the business is open on Saturdays and accepts orders for business posters.",
+    "review_status": "PENDING"
+  },
+  {
+    "record_id": "AFR-005",
+    "message": "I received my refund, thank you. However, I was charged twice for the same order. Please investigate and explain what happened.",
+    "language": "English",
+    "sentiment": "MIXED",
+    "primary_intent": "COMPLAINT",
+    "secondary_intents": [],
+    "annotator_justification": "The customer expresses appreciation for receiving the refund but reports a duplicate charge and requests an investigation.",
+    "review_status": "PENDING"
+  },
+  {
+    "record_id": "AFR-006",
+    "message": "Nimeagiza mabango 50 lakini sijapokea confirmation yoyote. Please connect me to someone who can help me.",
+    "language": "Kiswahili-English code-switching",
+    "sentiment": "NEGATIVE",
+    "primary_intent": "HUMAN ASSISTANCE",
+    "secondary_intents": ["COMPLAINT"],
+    "annotator_justification": "The customer reports missing order confirmation and explicitly requests assistance from a human agent.",
+    "review_status": "PENDING"
+  },
+  {
+    "record_id": "AFR-007",
+    "message": "I don't want a refund. I just need you to deliver the correct posters before Friday because the ones you sent have the wrong design.",
+    "language": "English",
+    "sentiment": "NEGATIVE",
+    "primary_intent": "COMPLAINT",
+    "secondary_intents": [],
+    "annotator_justification": "The customer rejects a refund, complains about the incorrect poster design and requests correctly designed replacements before Friday.",
+    "review_status": "PENDING"
+  },
+  {
+    "record_id": "AFR-008",
+    "message": "Nimeona bei zenu ni nafuu kuliko nilivyotarajia. Je, mnaweza kunipa quotation ya kuchapisha business cards 500 na delivery hadi Ruiru?",
+    "language": "English-Kiswahili code-switching",
+    "sentiment": "POSITIVE",
+    "primary_intent": "PRICE INQUIRY",
+    "secondary_intents": ["POSITIVE FEEDBACK", "GENERAL INFORMATION"],
+    "annotator_justification": "The customer expresses satisfaction with the prices, requests a quotation for printing 500 business cards and asks whether delivery to Ruiru is available.",
+    "review_status": "PENDING"
+  },
+  {
+    "record_id": "AFR-009",
+    "message": "I paid for 100 brochures last week. I have now received 60, and the remaining 40 are still missing. Please tell me when the balance will be delivered.",
+    "language": "English",
+    "sentiment": "NEGATIVE",
+    "primary_intent": "COMPLAINT",
+    "secondary_intents": ["ORDER TRACKING"],
+    "annotator_justification": "The customer reports receiving only 60 of the 100 brochures ordered and asks when the remaining 40 will be delivered.",
+    "review_status": "PENDING"
+  },
+  {
+    "record_id": "AFR-010",
+    "message": "Asanteni kwa kuwasiliana nami. I have received the correct posters now, and the quality is excellent. However, I still haven't received my official receipt. Please send it to my email.",
+    "language": "English-Kiswahili code-switching",
+    "sentiment": "MIXED",
+    "primary_intent": "GENERAL INFORMATION",
+    "secondary_intents": ["POSITIVE FEEDBACK", "COMPLAINT"],
+    "annotator_justification": "The customer appreciates the communication and praises the posters but reports a missing official receipt and requests that it be emailed.",
+    "review_status": "PENDING"
+  }
+]
